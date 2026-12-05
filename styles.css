@@ -522,6 +522,11 @@ img {
   width: 100%;
 }
 
+.mission-photo-portrait {
+  aspect-ratio: 1170 / 1331;
+  min-height: 0;
+}
+
 .info-image-wide {
   min-height: clamp(15rem, 22vw, 20rem);
 }
